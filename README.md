@@ -15,3 +15,5 @@ It worked!
 # Force Push Test
 
 What happens when I amend a commit and force push?
+
+It works!!
